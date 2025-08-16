@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our 1 Year of Love ❤️</title>
+  <style>
+    :root{
+      --pink1:#ffafcc; --pink2:#ffc8dd; --pink3:#ffe5ec;
+      --text:#5a2a57; --accent:#ff5d8f; --accent-dark:#e60073;
+      --rose:#d63384; --glow:rgba(255,105,180,.45);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      font-family:"Poppins",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:linear-gradient(135deg,var(--pink1),var(--pink2),var(--pink3));
+      color:var(--text);
+      text-align:center;
+      overflow-x:hidden;
+    }
+
+    /* Header / Nav */
+    header{
+      position:sticky; top:0; z-index:1000;
+      background:rgba(255,255,255,.6);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid rgba(255,255,255,.5);
+      padding:14px 8px;
+    }
+    header h1{
+      margin:0; font-size:26px; color:var(--rose); letter-spacing:.3px;
+    }
+    nav{margin-top:8px}
+    nav a{
+      display:inline-block; margin:0 10px; padding:8px 14px;
+      font-weight:600; text-decoration:none; border-radius:999px;
+      color:#a10f6b; background:rgba(255,255,255,.7);
+      box-shadow:0 6px 16px var(--glow);
+      transition:.25s transform,.25s box-shadow,.25s background;
+    }
+    nav a:hover{transform:translateY(-2px); background:#ffe0ef; box-shadow:0 10px 22px var(--glow);}
+
+    /* Sections */
+    section{
+      min-height:100vh; padding:56px 18px 88px;
+      display:flex; flex-direction:column; justify-content:center; align-items:center;
+      animation:fadeIn .9s ease;
+    }
+    @keyframes fadeIn{from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)}}
+
+    h2{margin:8px 0 16px; color:#8c1354; font-size:26px}
+
+    .card{
+      width:min(760px,92vw);
+      background:rgba(255,255,255,.65);
+      border-radius:22px; padding:22px 20px; margin:12px auto;
+      box-shadow:0 10px 26px var(--glow);
+      line-height:1.8; font-size:18px;
+    }
+    .accent{font-weight:700; color:#b11564}
+    .flirt{font-weight:700; color:#c9184a; font-size:20px}
+    .proposal-big{font-size:28px; color:#9d174d; font-weight:800}
+
+    /* Buttons */
+    .btn{
+      margin-top:18px; padding:14px 22px;
+      background:var(--accent); color:#fff; border:0; border-radius:14px;
+      font-size:17px; font-weight:700; cursor:pointer;
+      box-shadow:0 8px 20px var(--glow);
+      transition:.25s transform,.25s background,.25s box-shadow, .2s opacity;
+      user-select:none;
+    }
+    .btn:hover{background:var(--accent-dark); transform:translateY(-2px)}
+    .btn:disabled{opacity:.7; cursor:not-allowed}
+
+    footer{
+      padding:14px 10px; font-size:13px; color:#7a2c66;
+      background:rgba(255,255,255,.45);
+    }
+
+    /* Auto hearts (background) */
+    .floating-heart{
+      position:fixed; bottom:-24px; font-size:22px; color:#ff3e89; opacity:.8;
+      animation:floatUp linear forwards; z-index:0; pointer-events:none;
+      filter:drop-shadow(0 6px 10px rgba(255,0,85,.25));
+    }
+    @keyframes floatUp{
+      from{transform:translateY(0) translateX(0) rotate(0deg); opacity:.9}
+      to{transform:translateY(-115vh) translateX(var(--drift,0)) rotate(360deg); opacity:0}
+    }
+
+    /* YES burst hearts (foreground) */
+    .burst-heart{
+      position:fixed; font-size:28px; z-index:2000; pointer-events:none;
+      animation:burst .9s ease-out forwards;
+    }
+    @keyframes burst{
+      0%{transform:scale(.2); opacity:0}
+      40%{transform:scale(1.2); opacity:1}
+      100%{transform:scale(1); opacity:0}
+    }
+
+    /* Secret section hidden until YES */
+    .hidden{display:none}
+
+    /* Smooth anchor scroll (fallback for older browsers via JS too) */
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>💖 Happy 1 Year, My Love 💖</h1>
+    <nav aria-label="Main">
+      <a href="#love">❤️ Love Notes</a>
+      <a href="#flirt">💋 Flirty</a>
+      <a href="#proposal">💍 Proposal</a>
+      <a id="secretTab" class="hidden" href="#secret">🔒 Secret</a>
+    </nav>
+  </header>
+
+  <!-- PAGE 1: LOVE -->
+  <section id="love" aria-labelledby="love-title">
+    <h2 id="love-title">❤️ 365 Days of Pure Love</h2>
+    <div class="card">
+      🌸 From the day we met, my world turned rosier and softer…<br/>
+      💕 Your smile feels like home, your voice my favorite song, your eyes my favorite dream…<br/>
+      🌹 Thank you for choosing me—again and again—every single day.<br/><br/>
+      <span class="accent">You’re not just my girlfriend. You are my heart’s safest place. Forever. 💞</span>
+    </div>
+    <div class="card">
+      "Tum meri wo aadat ho, jise main kabhi chhodna nahi chahta…"<br/>
+      "Tum wo khwaab ho, jise main roz jeena chahta…"<br/>
+      "Aur tum wo mohabbat ho, jise main apni zindagi banana chahta hoon." ✨
+    </div>
+    <button class="btn" onclick="go('#flirt')">Next ➝</button>
+  </section>
+
+  <!-- PAGE 2: FLIRT -->
+  <section id="flirt" aria-labelledby="flirt-title">
+    <h2 id="flirt-title">💋 Little Flirty Confessions</h2>
+    <div class="card flirt">
+      😘 Stars? Nah. Your eyes already stole the sky. 🌟<br/>
+      🔥 Coffee? Don’t need it. Your smile powers my soul. ☕❤️<br/>
+      😍 Every time I see you, my heart whispers—<em>"damn, that’s my girl!"</em> 💘
+    </div>
+    <div class="card">
+      🥰 If kisses were raindrops, I’d give you a storm…<br/>
+      💋 If hugs were minutes, I’d give you eternity…<br/>
+      🌹 If love was life, I’d give you mine… and I already did. 💖
+    </div>
+    <button class="btn" onclick="go('#proposal')">Next ➝</button>
+  </section>
+
+  <!-- PAGE 3: PROPOSAL -->
+  <section id="proposal" aria-labelledby="proposal-title">
+    <h2 id="proposal-title">💍 A Proposal From My Heart</h2>
+    <div class="card proposal-big" role="dialog" aria-live="polite">
+      🌸 My Love… we’ve lived one beautiful year together,<br/>
+      ❤️ and I never want this story to end.<br/><br/>
+      You are my home, my dream, my forever. So today I ask…<br/><br/>
+      <strong>Will you be my Wife? 👰💖</strong>
+    </div>
+    <button id="yesBtn" class="btn" onclick="sayYes()">Yes, Forever ❤️</button>
+    <button class="btn" onclick="go('#love')">⬅ Back</button>
+  </section>
+
+  <!-- SECRET PAGE (UNLOCKS ON YES) -->
+  <section id="secret" class="hidden" aria-labelledby="secret-title">
+    <h2 id="secret-title">🔒 Our Secret Forever Page</h2>
+    <div class="card">
+      📝 Official announcement (straight from my heart):<br/><br/>
+      <span class="accent">From today, you’re not just my girlfriend—you’re my future. My Mrs. Forever. 💍</span><br/><br/>
+      I promise to protect your peace, celebrate your wins, hold your hand through storms, <br/>
+      and choose you in every lifetime. Always. Every day. In all ways. ❤️
+    </div>
+    <div class="card">
+      🌙 <em>"Main tumse utna pyaar karta hoon jitna lafzon mein kabhi aa nahi sakta."</em><br/>
+      🌸 <em>"Tum meri dua bhi ho, jawaab bhi ho."</em><br/>
+      🔥 <em>"Mujhe tumhara gussa bhi cute lagta hai, aur tumhare nakhre… dangerous cute." 😏💕</em>
+    </div>
+    <div class="card">
+      💌 Signature Promises:<br/>
+      • I’ll listen. Even to the words you don’t say.<br/>
+      • I’ll show up. Especially on the hard days.<br/>
+      • I’ll love you loudly in private, and gently in public. 💞
+    </div>
+    <button class="btn" onclick="go('#flirt')">Go back to Flirty 💋</button>
+  </section>
+
+  <footer>Made with ❤️ by Your Forever Love</footer>
+
+  <script>
+    /* Smooth go-to helper (works even if browser disables CSS smooth scroll) */
+    function go(hash){
+      const el = document.querySelector(hash);
+      if(!el) return;
+      el.scrollIntoView({behavior:"smooth", block:"start"});
+    }
+
+    /* Background floating hearts (auto-play) */
+    function spawnFloatingHeart(){
+      const h = document.createElement("div");
+      h.className = "floating-heart";
+      h.textContent = Math.random() < 0.5 ? "💖" : "❤️";
+      h.style.left = Math.random()*100 + "vw";
+      h.style.setProperty("--drift", (Math.random()*60-30) + "px");
+      h.style.animationDuration = (3 + Math.random()*3) + "s";
+      document.body.appendChild(h);
+      setTimeout(()=>h.remove(), 6500);
+    }
+    const heartTimer = setInterval(spawnFloatingHeart, 800);
+
+    /* YES flow: unlock secret tab + section, confetti hearts burst, button state, auto-scroll */
+    function sayYes(){
+      const btn = document.getElementById("yesBtn");
+      btn.disabled = true;
+      btn.textContent = "You said YES! 💍💖";
+
+      // Save state so if she reloads, secret stays unlocked
+      try{ localStorage.setItem("saidYES","1"); }catch(e){}
+
+      // Show secret nav tab and section
+      document.getElementById("secret").classList.remove("hidden");
+      document.getElementById("secretTab").classList.remove("hidden");
+
+      // Heart burst animation at button position
+      const rect = btn.getBoundingClientRect();
+      const cx = rect.left + rect.width/2;
+      const cy = rect.top + rect.height/2;
+      burstHearts(cx, cy);
+
+      // Gentle delay then auto scroll to secret
+      setTimeout(()=>go("#secret"), 500);
+    }
+
+    /* Rehydrate YES state on load */
+    (function(){
+      try{
+        if(localStorage.getItem("saidYES")==="1"){
+          document.getElementById("secret").classList.remove("hidden");
+          document.getElementById("secretTab").classList.remove("hidden");
+          const btn = document.getElementById("yesBtn");
+          if(btn){ btn.disabled = true; btn.textContent = "You said YES! 💍💖"; }
+        }
+      }catch(e){}
+    })();
+
+    /* Burst hearts utility */
+    function burstHearts(x, y){
+      const count = 24; // pretty!
+      for(let i=0;i<count;i++){
+        const h = document.createElement("div");
+        h.className = "burst-heart";
+        h.textContent = i%3===0 ? "💖" : (i%3===1 ? "❤️" : "💗");
+        // start roughly at click center
+        h.style.left = x + "px";
+        h.style.top = y + "px";
+        // random scatter
+        const angle = (Math.PI * 2) * (i/count) + (Math.random()*0.4-0.2);
+        const dist = 60 + Math.random()*80;
+        const dx = Math.cos(angle)*dist;
+        const dy = Math.sin(angle)*dist;
+        h.animate(
+          [
+            { transform: "translate(-50%,-50%) scale(.2)", opacity: 0 },
+            { transform: `translate(${dx-50}%, ${dy-50}%) scale(1)`, opacity: 1 },
+            { transform: `translate(${dx-50}%, ${dy-50}%) scale(1)`, opacity: 0 }
+          ],
+          { duration: 900, easing: "cubic-bezier(.2,.8,.2,1)", fill: "forwards" }
+        );
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(), 950);
+      }
+      // Also spawn a few floating hearts instantly for extra vibe
+      for(let j=0;j<6;j++) spawnFloatingHeart();
+    }
+
+    // Accessibility: press "Y" to say YES (cute shortcut)
+    document.addEventListener("keydown", (e)=>{
+      if((e.key==="y"||e.key==="Y") && !document.getElementById("yesBtn").disabled){
+        sayYes();
+      }
+    });
+  </script>
+</body>
+</html>
